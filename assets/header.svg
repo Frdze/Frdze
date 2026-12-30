@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Frdze — creative developer and motion designer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101013"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- faint dot grid, right side only -->
+    <g fill="#F5F5F7" opacity="0.07">
+      <circle cx="880" cy="64" r="2.5"/><circle cx="920" cy="64" r="2.5"/><circle cx="960" cy="64" r="2.5"/><circle cx="1000" cy="64" r="2.5"/><circle cx="1040" cy="64" r="2.5"/><circle cx="1080" cy="64" r="2.5"/><circle cx="1120" cy="64" r="2.5"/>
+      <circle cx="880" cy="104" r="2.5"/><circle cx="920" cy="104" r="2.5"/><circle cx="960" cy="104" r="2.5"/><circle cx="1000" cy="104" r="2.5"/><circle cx="1040" cy="104" r="2.5"/><circle cx="1080" cy="104" r="2.5"/><circle cx="1120" cy="104" r="2.5"/>
+      <circle cx="880" cy="144" r="2.5"/><circle cx="920" cy="144" r="2.5"/><circle cx="960" cy="144" r="2.5"/><circle cx="1000" cy="144" r="2.5"/><circle cx="1040" cy="144" r="2.5"/><circle cx="1080" cy="144" r="2.5"/><circle cx="1120" cy="144" r="2.5"/>
+      <circle cx="880" cy="184" r="2.5"/><circle cx="920" cy="184" r="2.5"/><circle cx="960" cy="184" r="2.5"/><circle cx="1000" cy="184" r="2.5"/><circle cx="1040" cy="184" r="2.5"/><circle cx="1080" cy="184" r="2.5"/><circle cx="1120" cy="184" r="2.5"/>
+    </g>
+
+    <!-- monogram card -->
+    <g>
+      <rect x="952" y="88" width="144" height="144" rx="32" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+      <text x="1024" y="188" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#F5F5F7">F<tspan fill="#FACC15">.</tspan></text>
+    </g>
+
+    <!-- eyebrow -->
+    <rect x="72" y="66" width="36" height="4" rx="2" fill="#FACC15"/>
+    <text x="124" y="76" font-family="-apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="3.5" fill="#A1A1A6">CREATIVE DEVELOPER · MOTION DESIGNER</text>
+
+    <!-- name + sub -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      <text x="70" y="162" font-family="-apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="80" font-weight="700" letter-spacing="-2.5" fill="#F5F5F7">Frdze</text>
+      <text x="72" y="206" font-family="-apple-system, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="26" fill="#A1A1A6">I build web apps, interfaces, and tools for music.</text>
+    </g>
+
+    <!-- hairline + meta row -->
+    <line x1="72" y1="252" x2="1128" y2="252" stroke="#2C2C2E" stroke-width="1"/>
+    <text x="72" y="288" font-family="'Courier New', monospace" font-size="17" letter-spacing="1" fill="#86868B">React · TypeScript · After Effects · Python</text>
+    <text x="1128" y="288" text-anchor="end" font-family="'Courier New', monospace" font-size="17" letter-spacing="1" fill="#86868B">foliox-pro.vercel.app/firdzlyx</text>
+  </g>
+
+  <rect width="1199" height="319" x="0.5" y="0.5" rx="24" fill="none" stroke="#2C2C2E" stroke-width="1"/>
+</svg>
